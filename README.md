@@ -2,7 +2,7 @@
 
 I study Nanotechnology and Nanoelectronics Engineering at Zewail City of Science and Technology. I’m interested in the point where an electrical signal becomes an optical one. That’s what drew me to integrated photonics and to the analog circuits that drive photonic devices.
 
-One question I keep coming back to is **what changes when the model gets closer to the physical device?** In our amplifier, adding the layout parasitics cost us almost 15° of phase margin. In our fiber model, two modes with almost identical refractive indices became easier to tell apart once we looked at their fields.
+
 
 ## Selected projects
 
